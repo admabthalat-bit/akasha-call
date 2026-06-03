@@ -1,0 +1,6 @@
+{
+  "name": "Akasha Call",
+  "description": "A modern, lightweight calling and messaging client with local contact search, high-quality audio calling simulator, end-to-end encrypted chats, and light/dark theme toggle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
